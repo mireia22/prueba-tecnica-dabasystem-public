@@ -12,19 +12,12 @@
   .hover-border-grow(~".heroswiper");
 
   .heroswiper {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    .absolutefill();
     z-index: 1;
     will-change: clip-path;
   }
 
   .swiper-slide {
-    position: relative;
-    width: 100%;
-    height: 100%;
     overflow: hidden;
   }
 
@@ -38,13 +31,9 @@
     .responsiveimg();
   }
 
-  .herooverlay {
-    .absolutefill();
-    z-index: 2;
-  }
-
   .herocontent {
     .absolutefill();
+    z-index: 2;
     .sectionpadding();
     display: flex;
   }
@@ -77,8 +66,9 @@
     max-width: 50rem;
   }
   .herocta {
-    .primarycta();
+    .cta(@primary, @white);
   }
+
   // ── Nav arrows ──
 
   .heronav {
@@ -100,7 +90,7 @@
     border: none;
     color: @white;
     cursor: pointer;
-    .transition();
+    transition: background-color 0.3s ease;
     &:hover {
       background: fade(@white, 20%);
     }
@@ -145,7 +135,6 @@
 
     .heroctacontainer {
       align-items: flex-start;
-      text-align: left;
       gap: 1.5rem;
     }
 

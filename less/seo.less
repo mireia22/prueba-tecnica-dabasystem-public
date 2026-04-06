@@ -8,7 +8,7 @@
   overflow: hidden;
 
   // ── Full-screen background video ──
-  .seabgvideo {
+  .seobgvideo {
     .absolutefill();
     z-index: 0;
     object-fit: cover;
@@ -28,11 +28,12 @@
     .sectionpadding();
     z-index: 2;
     will-change: opacity;
+    opacity: 1;
 
     // Mask: white = opaque (white bg), black arc bands = transparent (video shows through)
     // 7 staggered quarter-circle arc bands from bottom-left, split at 45° diagonal
-    -webkit-mask-image: ~"url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22white%22%2F%3E%3Cg%20fill%3D%22black%22%3E%3Cpath%20d%3D%22M615.8%2C272.6%20A370%2C370%200%200%2C1%20840.4%2C445%20L797.1%2C470%20A320%2C320%200%200%2C0%20602.8%2C320.9%20Z%22%2F%3E%3Cpath%20d%3D%22M598.2%2C338.3%20A302%2C302%200%200%2C1%20781.5%2C479%20L738.2%2C504%20A252%2C252%200%200%2C0%20585.2%2C386.6%20Z%22%2F%3E%3Cpath%20d%3D%22M580.6%2C404%20A234%2C234%200%200%2C1%20722.6%2C513%20L679.3%2C538%20A184%2C184%200%200%2C0%20567.6%2C452.3%20Z%22%2F%3E%3Cpath%20d%3D%22M563%2C469.7%20A166%2C166%200%200%2C1%20663.8%2C547%20L620.5%2C572%20A116%2C116%200%200%2C0%20550%2C518%20Z%22%2F%3E%3Cpath%20d%3D%22M352%2C339%20A336%2C336%200%200%2C1%20607%2C305.4%20L594%2C353.7%20A286%2C286%200%200%2C0%20377%2C382.3%20Z%22%2F%3E%3Cpath%20d%3D%22M386%2C397.9%20A268%2C268%200%200%2C1%20589.4%2C371.1%20L576.4%2C419.4%20A218%2C218%200%200%2C0%20411%2C441.2%20Z%22%2F%3E%3Cpath%20d%3D%22M420%2C456.8%20A200%2C200%200%200%2C1%20571.8%2C436.8%20L558.8%2C485.1%20A150%2C150%200%200%2C0%20445%2C500.1%20Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E')";
-    mask-image: ~"url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22white%22%2F%3E%3Cg%20fill%3D%22black%22%3E%3Cpath%20d%3D%22M615.8%2C272.6%20A370%2C370%200%200%2C1%20840.4%2C445%20L797.1%2C470%20A320%2C320%200%200%2C0%20602.8%2C320.9%20Z%22%2F%3E%3Cpath%20d%3D%22M598.2%2C338.3%20A302%2C302%200%200%2C1%20781.5%2C479%20L738.2%2C504%20A252%2C252%200%200%2C0%20585.2%2C386.6%20Z%22%2F%3E%3Cpath%20d%3D%22M580.6%2C404%20A234%2C234%200%200%2C1%20722.6%2C513%20L679.3%2C538%20A184%2C184%200%200%2C0%20567.6%2C452.3%20Z%22%2F%3E%3Cpath%20d%3D%22M563%2C469.7%20A166%2C166%200%200%2C1%20663.8%2C547%20L620.5%2C572%20A116%2C116%200%200%2C0%20550%2C518%20Z%22%2F%3E%3Cpath%20d%3D%22M352%2C339%20A336%2C336%200%200%2C1%20607%2C305.4%20L594%2C353.7%20A286%2C286%200%200%2C0%20377%2C382.3%20Z%22%2F%3E%3Cpath%20d%3D%22M386%2C397.9%20A268%2C268%200%200%2C1%20589.4%2C371.1%20L576.4%2C419.4%20A218%2C218%200%200%2C0%20411%2C441.2%20Z%22%2F%3E%3Cpath%20d%3D%22M420%2C456.8%20A200%2C200%200%200%2C1%20571.8%2C436.8%20L558.8%2C485.1%20A150%2C150%200%200%2C0%20445%2C500.1%20Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E')";
+    -webkit-mask-image: url("../media/seomask.svg");
+    mask-image: url("../media/seomask.svg");
     -webkit-mask-size: cover;
     mask-size: cover;
     -webkit-mask-position: 90% 70%;
@@ -51,28 +52,24 @@
     font-family: @fontsecondary;
     line-height: @lhXL;
     font-weight: 400;
-    color: @primary;
     font-size: 5.6rem;
     margin-bottom: 2rem;
   }
 
   .seosubtitle {
     font-size: 3.2rem;
-    color: @primary;
-    line-height: 1.4;
+    line-height: @lhbase;
 
     strong {
       font-weight: 700;
     }
   }
 
-  // ── State 2: Video
+  // ── State 2: Video ──
 
   .seostate2 {
     .absolutefill();
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    .flexcenter();
     z-index: 1;
     opacity: 0;
     will-change: opacity;
@@ -89,44 +86,42 @@
     width: 100%;
   }
 
-  .seoheading,
-  .seoheading-cont,
+  .seoheading {
+    font-size: 4.4rem;
+    font-weight: 300;
+    line-height: 1.5;
+
+    strong {
+      font-weight: 700;
+    }
+  }
+
   .seolines {
     font-size: 4.4rem;
     font-weight: 300;
     line-height: 1.5;
-  }
-
-  .seoheading,
-  .seoheading-cont {
-    margin-bottom: 0;
-  }
-
-  .seoheading strong {
-    font-weight: 700;
-  }
-
-  .seolines {
     margin-bottom: 4rem;
   }
 
   .seodesc {
     font-size: @fontMD;
-    font-weight: 400;
     line-height: 1.7;
     margin-bottom: 4rem;
-  }
-
-  .seoline {
-    display: block;
   }
 
   .seoprogress {
     display: none;
   }
 
+  .seoprogressfill {
+    height: 100%;
+    width: 25%;
+    background: @white;
+    transition: width 0.4s ease;
+  }
+
   .seocta {
-    .primaryinversecta();
+    .cta(@white, @primary);
   }
 
   // ── Responsive ──
@@ -155,22 +150,23 @@
       padding: 0 3rem;
     }
 
-    .seoleft {
-      display: none;
-    }
-
-    .seoheading-cont::before {
-      content: "Impulsem ";
-      font-weight: 700;
-    }
-
-    .seoheading,
-    .seoheading-cont {
+    .seoheading {
       font-size: ~"calc(2.4rem + 1.5vw)";
     }
 
     .seolines {
       font-size: ~"calc(2rem + 1vw)";
+    }
+  }
+
+  @media (min-width: (@bpmobile + 1)) and (max-width: @bptablet) {
+    .seoleft {
+      display: none;
+    }
+
+    .seoline:first-child::before {
+      content: "Impulsem ";
+      font-weight: 700;
     }
   }
 
@@ -196,19 +192,8 @@
     }
 
     // ── seostate2: centered column with cycling text ──
-    .seoleft {
-      display: block;
-    }
-
-    .seoheading-cont::before {
-      content: none;
-    }
-
     .seooverlay {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
+      .flexcenter(column);
       text-align: center;
       height: 100%;
       padding: 4rem 2rem;
@@ -219,17 +204,12 @@
       margin-bottom: 2rem;
     }
 
-    .seocycler {
+    .seolines {
       display: grid;
       min-height: 3.6rem;
       margin-bottom: 2rem;
     }
 
-    .seolines {
-      display: contents;
-    }
-
-    .seoheading-cont,
     .seoline {
       grid-area: 1 / 1;
       opacity: 0;
@@ -237,7 +217,7 @@
       font-size: 2.4rem;
     }
 
-    .seoheading-cont {
+    .seoline:first-child {
       opacity: 1;
     }
 
@@ -250,16 +230,8 @@
       overflow: hidden;
     }
 
-    .seoprogress-fill {
-      height: 100%;
-      width: 25%;
-      background: @white;
-      transition: width 0.4s ease;
-    }
-
     .seodesc {
-      font-size: 1.5rem;
-      text-align: center;
+      font-size: @fontBase;
     }
 
     .seoright {
@@ -267,14 +239,6 @@
       flex-direction: column;
       align-items: center;
       width: 100%;
-    }
-
-    .seocta {
-      padding: 1.2rem 2.4rem;
-      font-size: 1.2rem;
-      background-color: transparent;
-      color: @white;
-      border: 1px solid @white;
     }
   }
 }

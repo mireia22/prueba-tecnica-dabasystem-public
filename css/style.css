@@ -30,24 +30,24 @@ a {
   color: inherit;
 }
 @media (prefers-reduced-motion: reduce) {
-  .mdl-hero .herooverlay,
+  .mdl-hero .herocontent,
   .mdl-seo .seostate1,
   .mdl-seo .seostate2,
   .mdl-seo .seotextblock {
     transition: none !important;
   }
 }
-.scroll-spacer {
+.scrollspacer {
   height: 300vh;
   pointer-events: none;
 }
 @media (max-width: 768px) {
-  .scroll-spacer {
+  .scrollspacer {
     height: 280vh;
   }
 }
 @media (max-width: 480px) {
-  .scroll-spacer {
+  .scrollspacer {
     height: 270vh;
   }
 }
@@ -66,22 +66,19 @@ a {
   clip-path: inset(0 0 0 0 round 0);
   transition: clip-path 0.6s ease;
 }
-.mdl-hero.hover-active .heroswiper {
+.mdl-hero.hoveractive .heroswiper {
   clip-path: inset(0 3rem 0 3rem round 6rem);
 }
 .mdl-hero .heroswiper {
   position: absolute;
   top: 0;
   left: 0;
-  right: 0;
-  bottom: 0;
+  width: 100%;
+  height: 100%;
   z-index: 1;
   will-change: clip-path;
 }
 .mdl-hero .swiper-slide {
-  position: relative;
-  width: 100%;
-  height: 100%;
   overflow: hidden;
 }
 .mdl-hero .herolink {
@@ -94,20 +91,13 @@ a {
   height: 100%;
   object-fit: cover;
 }
-.mdl-hero .herooverlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 2;
-}
 .mdl-hero .herocontent {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
+  z-index: 2;
   padding: 7rem 8rem;
   display: flex;
 }
@@ -165,7 +155,7 @@ a {
 }
 @media (max-width: 480px) {
   .mdl-hero .herocta {
-    font-size: 1rem;
+    font-size: 1.2rem;
   }
 }
 .mdl-hero .herocta span {
@@ -180,6 +170,7 @@ a {
 }
 .mdl-hero .herocta:hover {
   background-color: #0969b3;
+  color: #ffffff;
 }
 .mdl-hero .heronav {
   position: absolute;
@@ -202,7 +193,7 @@ a {
   border: none;
   color: #ffffff;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease;
 }
 .mdl-hero .heroprev:hover,
 .mdl-hero .heronext:hover {
@@ -242,7 +233,6 @@ a {
   }
   .mdl-hero .heroctacontainer {
     align-items: flex-start;
-    text-align: left;
     gap: 1.5rem;
   }
   .mdl-hero .heronav {
@@ -258,7 +248,7 @@ a {
   z-index: 10;
   overflow: hidden;
 }
-.mdl-seo .seabgvideo {
+.mdl-seo .seobgvideo {
   position: absolute;
   top: 0;
   left: 0;
@@ -284,8 +274,9 @@ a {
   padding: 7rem 8rem;
   z-index: 2;
   will-change: opacity;
-  -webkit-mask-image: url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22white%22%2F%3E%3Cg%20fill%3D%22black%22%3E%3Cpath%20d%3D%22M615.8%2C272.6%20A370%2C370%200%200%2C1%20840.4%2C445%20L797.1%2C470%20A320%2C320%200%200%2C0%20602.8%2C320.9%20Z%22%2F%3E%3Cpath%20d%3D%22M598.2%2C338.3%20A302%2C302%200%200%2C1%20781.5%2C479%20L738.2%2C504%20A252%2C252%200%200%2C0%20585.2%2C386.6%20Z%22%2F%3E%3Cpath%20d%3D%22M580.6%2C404%20A234%2C234%200%200%2C1%20722.6%2C513%20L679.3%2C538%20A184%2C184%200%200%2C0%20567.6%2C452.3%20Z%22%2F%3E%3Cpath%20d%3D%22M563%2C469.7%20A166%2C166%200%200%2C1%20663.8%2C547%20L620.5%2C572%20A116%2C116%200%200%2C0%20550%2C518%20Z%22%2F%3E%3Cpath%20d%3D%22M352%2C339%20A336%2C336%200%200%2C1%20607%2C305.4%20L594%2C353.7%20A286%2C286%200%200%2C0%20377%2C382.3%20Z%22%2F%3E%3Cpath%20d%3D%22M386%2C397.9%20A268%2C268%200%200%2C1%20589.4%2C371.1%20L576.4%2C419.4%20A218%2C218%200%200%2C0%20411%2C441.2%20Z%22%2F%3E%3Cpath%20d%3D%22M420%2C456.8%20A200%2C200%200%200%2C1%20571.8%2C436.8%20L558.8%2C485.1%20A150%2C150%200%200%2C0%20445%2C500.1%20Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E');
-  mask-image: url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22white%22%2F%3E%3Cg%20fill%3D%22black%22%3E%3Cpath%20d%3D%22M615.8%2C272.6%20A370%2C370%200%200%2C1%20840.4%2C445%20L797.1%2C470%20A320%2C320%200%200%2C0%20602.8%2C320.9%20Z%22%2F%3E%3Cpath%20d%3D%22M598.2%2C338.3%20A302%2C302%200%200%2C1%20781.5%2C479%20L738.2%2C504%20A252%2C252%200%200%2C0%20585.2%2C386.6%20Z%22%2F%3E%3Cpath%20d%3D%22M580.6%2C404%20A234%2C234%200%200%2C1%20722.6%2C513%20L679.3%2C538%20A184%2C184%200%200%2C0%20567.6%2C452.3%20Z%22%2F%3E%3Cpath%20d%3D%22M563%2C469.7%20A166%2C166%200%200%2C1%20663.8%2C547%20L620.5%2C572%20A116%2C116%200%200%2C0%20550%2C518%20Z%22%2F%3E%3Cpath%20d%3D%22M352%2C339%20A336%2C336%200%200%2C1%20607%2C305.4%20L594%2C353.7%20A286%2C286%200%200%2C0%20377%2C382.3%20Z%22%2F%3E%3Cpath%20d%3D%22M386%2C397.9%20A268%2C268%200%200%2C1%20589.4%2C371.1%20L576.4%2C419.4%20A218%2C218%200%200%2C0%20411%2C441.2%20Z%22%2F%3E%3Cpath%20d%3D%22M420%2C456.8%20A200%2C200%200%200%2C1%20571.8%2C436.8%20L558.8%2C485.1%20A150%2C150%200%200%2C0%20445%2C500.1%20Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E');
+  opacity: 1;
+  -webkit-mask-image: url("../media/seomask.svg");
+  mask-image: url("../media/seomask.svg");
   -webkit-mask-size: cover;
   mask-size: cover;
   -webkit-mask-position: 90% 70%;
@@ -302,13 +293,11 @@ a {
   font-family: "ABeeZee", sans-serif;
   line-height: 1.2;
   font-weight: 400;
-  color: #0f265c;
   font-size: 5.6rem;
   margin-bottom: 2rem;
 }
 .mdl-seo .seosubtitle {
   font-size: 3.2rem;
-  color: #0f265c;
   line-height: 1.4;
 }
 .mdl-seo .seosubtitle strong {
@@ -323,6 +312,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: row;
   z-index: 1;
   opacity: 0;
   will-change: opacity;
@@ -337,34 +327,33 @@ a {
   padding: 0 8rem;
   width: 100%;
 }
-.mdl-seo .seoheading,
-.mdl-seo .seoheading-cont,
-.mdl-seo .seolines {
+.mdl-seo .seoheading {
   font-size: 4.4rem;
   font-weight: 300;
   line-height: 1.5;
-}
-.mdl-seo .seoheading,
-.mdl-seo .seoheading-cont {
-  margin-bottom: 0;
 }
 .mdl-seo .seoheading strong {
   font-weight: 700;
 }
 .mdl-seo .seolines {
+  font-size: 4.4rem;
+  font-weight: 300;
+  line-height: 1.5;
   margin-bottom: 4rem;
 }
 .mdl-seo .seodesc {
   font-size: 2rem;
-  font-weight: 400;
   line-height: 1.7;
   margin-bottom: 4rem;
 }
-.mdl-seo .seoline {
-  display: block;
-}
 .mdl-seo .seoprogress {
   display: none;
+}
+.mdl-seo .seoprogressfill {
+  height: 100%;
+  width: 25%;
+  background: #ffffff;
+  transition: width 0.4s ease;
 }
 .mdl-seo .seocta {
   display: inline-block;
@@ -381,7 +370,7 @@ a {
 }
 @media (max-width: 480px) {
   .mdl-seo .seocta {
-    font-size: 1rem;
+    font-size: 1.2rem;
   }
 }
 .mdl-seo .seocta span {
@@ -418,19 +407,20 @@ a {
     grid-template-columns: 1fr;
     padding: 0 3rem;
   }
-  .mdl-seo .seoleft {
-    display: none;
-  }
-  .mdl-seo .seoheading-cont::before {
-    content: "Impulsem ";
-    font-weight: 700;
-  }
-  .mdl-seo .seoheading,
-  .mdl-seo .seoheading-cont {
+  .mdl-seo .seoheading {
     font-size: calc(2.4rem + 1.5vw);
   }
   .mdl-seo .seolines {
     font-size: calc(2rem + 1vw);
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .mdl-seo .seoleft {
+    display: none;
+  }
+  .mdl-seo .seoline:first-child::before {
+    content: "Impulsem ";
+    font-weight: 700;
   }
 }
 @media (max-width: 480px) {
@@ -449,17 +439,11 @@ a {
   .mdl-seo .seosubtitle {
     font-size: 1.8rem;
   }
-  .mdl-seo .seoleft {
-    display: block;
-  }
-  .mdl-seo .seoheading-cont::before {
-    content: none;
-  }
   .mdl-seo .seooverlay {
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
     text-align: center;
     height: 100%;
     padding: 4rem 2rem;
@@ -468,22 +452,18 @@ a {
     font-size: 2.8rem;
     margin-bottom: 2rem;
   }
-  .mdl-seo .seocycler {
+  .mdl-seo .seolines {
     display: grid;
     min-height: 3.6rem;
     margin-bottom: 2rem;
   }
-  .mdl-seo .seolines {
-    display: contents;
-  }
-  .mdl-seo .seoheading-cont,
   .mdl-seo .seoline {
     grid-area: 1 / 1;
     opacity: 0;
     transition: opacity 0.4s ease;
     font-size: 2.4rem;
   }
-  .mdl-seo .seoheading-cont {
+  .mdl-seo .seoline:first-child {
     opacity: 1;
   }
   .mdl-seo .seoprogress {
@@ -494,27 +474,13 @@ a {
     margin-bottom: 6rem;
     overflow: hidden;
   }
-  .mdl-seo .seoprogress-fill {
-    height: 100%;
-    width: 25%;
-    background: #ffffff;
-    transition: width 0.4s ease;
-  }
   .mdl-seo .seodesc {
-    font-size: 1.5rem;
-    text-align: center;
+    font-size: 1.6rem;
   }
   .mdl-seo .seoright {
     display: flex;
     flex-direction: column;
     align-items: center;
     width: 100%;
-  }
-  .mdl-seo .seocta {
-    padding: 1.2rem 2.4rem;
-    font-size: 1.2rem;
-    background-color: transparent;
-    color: #ffffff;
-    border: 1px solid #ffffff;
   }
 }

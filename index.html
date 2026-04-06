@@ -23,34 +23,32 @@
     <div class="swiper heroswiper">
       <div class="swiper-wrapper">
         <div class="swiper-slide">
-          <a href="img/hero01.jpg" data-fancybox="hero" class="herolink">
-            <img src="img/hero01.jpg" alt="World Trade Center Barcelona — Vista edifici" class="heroimg">
+          <a href="media/hero01.jpg" data-fancybox="hero" class="herolink">
+            <img src="media/hero01.jpg" alt="Vista de l'edifici WTC Barcelona des del port" class="heroimg">
           </a>
         </div>
         <div class="swiper-slide">
-          <a href="img/hero02.jpg" data-fancybox="hero" class="herolink">
-            <img src="img/hero02.jpg" alt="World Trade Center Barcelona — Oficines" class="heroimg">
+          <a href="media/hero02.jpg" data-fancybox="hero" class="herolink">
+            <img src="media/hero02.jpg" alt="Interior d'oficines al WTC Barcelona" class="heroimg">
           </a>
         </div>
       </div>
     </div>
 
     <!-- Static overlay -->
-    <div class="herooverlay">
-      <div class="herocontent">
-        <div class="herotitlecontainer">
-          <h1 class="herotitle">
-            Impulsant futur<br>
-            <strong>vora el mar</strong>
-          </h1>
-        </div>
-        <div class="heroctacontainer">
-          <p class="heroctadescription">
-            Uneix-te a l'ecosistema empresarial on
-            les idees del futur neixen davant del mar
-          </p>
-          <a href="https://www.wtcbarcelona.com/ca/contacte/" class="herocta"><span>SOL·LICITAR VISITA</span></a>
-        </div>
+    <div class="herocontent">
+      <div class="herotitlecontainer">
+        <h1 class="herotitle">
+          Impulsant futur<br>
+          <strong>vora el mar</strong>
+        </h1>
+      </div>
+      <div class="heroctacontainer">
+        <p class="heroctadescription">
+          Uneix-te a l'ecosistema empresarial on
+          les idees del futur neixen davant del mar
+        </p>
+        <a href="https://www.wtcbarcelona.com/ca/contacte/" class="herocta"><span>SOL·LICITAR VISITA</span></a>
       </div>
     </div>
 
@@ -73,8 +71,8 @@
   <!-- MODULE 2: SEO (Scroll transition — waves → video) -->
   <section class="mdl-seo">
 
-    <video class="seabgvideo" autoplay muted loop playsinline>
-      <source src="img/seo_sea.mp4" type="video/mp4">
+    <video class="seobgvideo" aria-hidden="true" autoplay muted loop playsinline>
+      <source src="media/seabg.mp4" type="video/mp4">
     </video>
 
     <!-- State 1: White background with wave-shaped mask revealing video -->
@@ -92,15 +90,16 @@
           <h2 class="seoheading"><strong>Impulsem</strong></h2>
         </div>
         <div class="seoright">
-          <div class="seocycler">
-            <p class="seoheading-cont">el futur dels espais de treball.</p>
-            <p class="seolines">
-              <span class="seoline">oficines per créixer sobre el mar.</span>
-              <span class="seoline">creació de valor i competitivitat.</span>
-              <span class="seoline">futur des del port.</span>
-            </p>
+          <div class="seolines">
+            <p class="seoline">el futur dels espais de treball.</p>
+            <p class="seoline">oficines per créixer sobre el mar.</p>
+            <p class="seoline">creació de valor i competitivitat.</p>
+            <p class="seoline">futur des del port.</p>
           </div>
-          <div class="seoprogress"><div class="seoprogress-fill"></div></div>
+
+          <div class="seoprogress">
+            <div class="seoprogressfill"></div>
+          </div>
           <p class="seodesc">
             Treballar al WTC Barcelona és connectar amb un entorn únic on el mar
             inspira cada idea. Un ecosistema vibrant que impulsa talent, benestar i
@@ -113,12 +112,12 @@
 
   </section>
 
-  <div class="scroll-spacer" aria-hidden="true"></div>
+  <div class="scrollspacer" aria-hidden="true"></div>
 
   <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
-  <script src="js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script defer src="js/main.js"></script>
 
 </body>
 
