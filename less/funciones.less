@@ -1,0 +1,180 @@
+// ── COLORS ──
+
+@primary: #0f265c;
+@primary-light: #0969b3;
+@white: #ffffff;
+
+// ── FONTS ──
+@fontprimary: "Montserrat", sans-serif;
+@fontsecondary: "ABeeZee", sans-serif;
+
+// ── TYPOGRAPHY TOKENS ──
+
+// Font size
+@fontXXL: 6rem;
+@fontXL: 4.8rem;
+@fontLG: 2.4rem;
+@fontMD: 2rem;
+@fontBase: 1.6rem;
+@fontSM: 1.4rem;
+@fontXS: 1.2rem;
+@fontXXS: 1rem;
+
+// LINE HEIGHT
+@lhXL: 1.2;
+@lhXXL: 1.15;
+@lhLG: 1.6;
+@lhbase: 1.4;
+
+// ── BREAKPOINTS ──
+@bptablet: 768px;
+@bpmobile: 480px;
+
+// ── LAYOUT ──
+
+@containermax: 140rem;
+@heroheight: 100vh;
+@sectionpadding-v: 7rem;
+@sectionpadding-h: 8rem;
+
+// ── TRANSITIONS ──
+@transitionbase: 0.6s ease;
+
+// ── LAYOUT MIXINS ──
+
+.flexcenter(@direction: row) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: @direction;
+}
+
+.absolutefill() {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sectionpadding() {
+  padding: @sectionpadding-v @sectionpadding-h;
+}
+
+.transition(@prop: all, @dur: 0.3s, @ease: ease) {
+  transition: @prop @dur @ease;
+}
+
+// ── HOVER BORDER GROW ──
+
+.hover-border-grow(@target, @radius: 6rem, @inset: 3rem, @speed: @transitionbase) {
+  @{target} {
+    clip-path: inset(0 0 0 0 round 0);
+    transition: clip-path @speed;
+  }
+
+  &.hover-active @{target} {
+    clip-path: inset(0 @inset 0 @inset round @radius);
+  }
+}
+
+.responsiveimg() {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+// ── TYPOGRAPHY MIXINS ──
+
+.heading1() {
+  font-size: @fontXXL;
+  line-height: @lhXXL;
+  font-weight: 400;
+
+  @media (max-width: @bpmobile) {
+    font-size: @fontXL;
+  }
+}
+
+.heading2() {
+  font-family: @fontsecondary;
+  font-size: @fontXL;
+  line-height: @lhXL;
+  font-weight: 400;
+}
+
+.textLG() {
+  font-size: @fontLG;
+  line-height: @lhLG;
+  font-weight: 400;
+
+  @media (max-width: @bpmobile) {
+    font-size: @fontBase;
+  }
+}
+
+.textBase() {
+  font-size: @fontBase;
+  line-height: @lhLG;
+  font-weight: 400;
+}
+
+.textbtn() {
+  font-size: @fontSM;
+  font-weight: 600;
+  text-transform: uppercase;
+  @media (max-width: @bpmobile) {
+    font-size: @fontXXS;
+  }
+}
+
+// ── TEXT ROLL  ──
+.text-roll(@offset: 1.5em, @speed: 0.3s) {
+  span {
+    display: block;
+    overflow: hidden;
+    -webkit-text-fill-color: transparent;
+    text-shadow:
+      0 @offset 0 currentColor,
+      0 0 0 currentColor;
+    transition: text-shadow @speed ease;
+  }
+
+  &:hover span {
+    text-shadow:
+      0 0 0 currentColor,
+      0 -@offset 0 currentColor;
+  }
+}
+
+.ctabase() {
+  display: inline-block;
+  padding: 1.2rem 2.4rem;
+  .textbtn();
+  cursor: pointer;
+  border-radius: 0.25rem;
+  border: none;
+  transition: background-color 0.3s ease;
+  .text-roll();
+}
+
+.primarycta() {
+  .ctabase();
+  background-color: @primary;
+  color: @white;
+
+  &:hover {
+    background-color: @primary-light;
+  }
+}
+
+.primaryinversecta() {
+  .ctabase();
+  background-color: @white;
+  color: @primary;
+
+  &:hover {
+    background-color: @primary-light;
+    color: @white;
+  }
+}

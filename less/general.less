@@ -1,0 +1,59 @@
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: @fontprimary;
+  font-size: @fontBase;
+  color: @primary;
+  line-height: @lhbase;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+// ── Accessibility ──
+
+@media (prefers-reduced-motion: reduce) {
+  .mdl-hero .herooverlay,
+  .mdl-seo .seostate1,
+  .mdl-seo .seostate2,
+  .mdl-seo .seotextblock {
+    transition: none !important;
+  }
+}
+
+// ── Scroll spacer (invisible, creates scroll distance) ──
+
+.scroll-spacer {
+  height: 300vh;
+  pointer-events: none;
+  @media (max-width: @bptablet) {
+    height: 280vh;
+  }
+  @media (max-width: @bpmobile) {
+    height: 270vh;
+  }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Trade Center Barcelona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ABeeZee&family=Montserrat:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- MODULE 1: HERO (Slider) -->
+  <section class="mdl-hero">
+
+    <!-- Slider — only images cycle -->
+    <div class="swiper heroswiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <a href="img/hero01.jpg" data-fancybox="hero" class="herolink">
+            <img src="img/hero01.jpg" alt="World Trade Center Barcelona — Vista edifici" class="heroimg">
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a href="img/hero02.jpg" data-fancybox="hero" class="herolink">
+            <img src="img/hero02.jpg" alt="World Trade Center Barcelona — Oficines" class="heroimg">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Static overlay -->
+    <div class="herooverlay">
+      <div class="herocontent">
+        <div class="herotitlecontainer">
+          <h1 class="herotitle">
+            Impulsant futur<br>
+            <strong>vora el mar</strong>
+          </h1>
+        </div>
+        <div class="heroctacontainer">
+          <p class="heroctadescription">
+            Uneix-te a l'ecosistema empresarial on
+            les idees del futur neixen davant del mar
+          </p>
+          <a href="https://www.wtcbarcelona.com/ca/contacte/" class="herocta"><span>SOL·LICITAR VISITA</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation arrows -->
+    <div class="heronav">
+      <button type="button" class="heroprev" aria-label="Anterior">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M19 12H5M5 12L12 19M5 12L12 5" />
+        </svg>
+      </button>
+      <button type="button" class="heronext" aria-label="Següent">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M5 12H19M19 12L12 5M19 12L12 19" />
+        </svg>
+      </button>
+    </div>
+
+  </section>
+
+  <!-- MODULE 2: SEO (Scroll transition — waves → video) -->
+  <section class="mdl-seo">
+
+    <video class="seabgvideo" autoplay muted loop playsinline>
+      <source src="img/seo_sea.mp4" type="video/mp4">
+    </video>
+
+    <!-- State 1: White background with wave-shaped mask revealing video -->
+    <div class="seostate1">
+      <div class="seotextblock">
+        <h2 class="seotitle">World Trade Center<br>Barcelona</h2>
+        <p class="seosubtitle"><strong>Treballa, Viu, Connecta</strong></p>
+      </div>
+    </div>
+
+    <!-- State 2: Full-screen video/blue background with text -->
+    <div class="seostate2">
+      <div class="seooverlay">
+        <div class="seoleft">
+          <h2 class="seoheading"><strong>Impulsem</strong></h2>
+        </div>
+        <div class="seoright">
+          <div class="seocycler">
+            <p class="seoheading-cont">el futur dels espais de treball.</p>
+            <p class="seolines">
+              <span class="seoline">oficines per créixer sobre el mar.</span>
+              <span class="seoline">creació de valor i competitivitat.</span>
+              <span class="seoline">futur des del port.</span>
+            </p>
+          </div>
+          <div class="seoprogress"><div class="seoprogress-fill"></div></div>
+          <p class="seodesc">
+            Treballar al WTC Barcelona és connectar amb un entorn únic on el mar
+            inspira cada idea. Un ecosistema vibrant que impulsa talent, benestar i
+            innovació. Aquí, el futur es dissenya vora el Mediterrani.
+          </p>
+          <a href="https://www.wtcbarcelona.com/ca/contacte/" class="seocta"><span>SOL·LICITAR VISITA</span></a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="scroll-spacer" aria-hidden="true"></div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

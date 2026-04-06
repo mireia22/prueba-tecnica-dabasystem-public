@@ -1,0 +1,21 @@
+{
+  "name": "prueba-tecnica-dabasystem",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "lessc less/style.less css/style.css",
+    "watch": "less-watch-compiler",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "less": "^4.6.4"
+  },
+  "dependencies": {
+    "less-watch-compiler": "^1.17.5"
+  }
+}

@@ -1,0 +1,156 @@
+.mdl-hero {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  clip-path: inset(0 0 0 0 round 0);
+  will-change: clip-path, transform;
+  z-index: 20;
+
+  .hover-border-grow(~".heroswiper");
+
+  .heroswiper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    will-change: clip-path;
+  }
+
+  .swiper-slide {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .herolink {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .heroimg {
+    .responsiveimg();
+  }
+
+  .herooverlay {
+    .absolutefill();
+    z-index: 2;
+  }
+
+  .herocontent {
+    .absolutefill();
+    .sectionpadding();
+    display: flex;
+  }
+
+  .herotitlecontainer {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    margin-bottom: 10rem;
+  }
+  .herotitle {
+    .heading1();
+    color: @white;
+    strong {
+      font-weight: 600;
+    }
+  }
+
+  .heroctacontainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 2.5rem;
+  }
+
+  .heroctadescription {
+    .textLG();
+    color: @white;
+    max-width: 50rem;
+  }
+  .herocta {
+    .primarycta();
+  }
+  // ── Nav arrows ──
+
+  .heronav {
+    position: absolute;
+    bottom: @sectionpadding-v;
+    left: 5rem;
+    z-index: 10;
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .heroprev,
+  .heronext {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 0.4rem;
+    .flexcenter();
+    background: fade(@white, 10%);
+    border: none;
+    color: @white;
+    cursor: pointer;
+    .transition();
+    &:hover {
+      background: fade(@white, 20%);
+    }
+    svg {
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+
+  // ── Responsive ──
+
+  @media (max-width: @bptablet) {
+    .herocontent {
+      padding: 4rem 2.5rem;
+    }
+    .herotitle {
+      font-size: ~"calc(3.2rem + 2vw)";
+    }
+    .heronav {
+      bottom: 4rem;
+      left: 2.5rem;
+    }
+  }
+
+  @media (max-width: @bpmobile) {
+    .heroswiper {
+      clip-path: none;
+      transition: none;
+    }
+
+    .herocontent {
+      flex-direction: column;
+      justify-content: flex-end;
+      gap: 1.5rem;
+    }
+
+    .herotitlecontainer {
+      align-items: flex-end;
+      flex: 0;
+      margin-bottom: 0;
+    }
+
+    .heroctacontainer {
+      align-items: flex-start;
+      text-align: left;
+      gap: 1.5rem;
+    }
+
+    .heronav {
+      display: none;
+    }
+  }
+}
