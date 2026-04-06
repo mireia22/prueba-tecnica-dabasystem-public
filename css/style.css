@@ -58,7 +58,7 @@ a {
   width: 100%;
   height: 100vh;
   overflow: hidden;
-  background: #0f265c;
+  background: #ffffff;
   clip-path: inset(0 0 0 0 round 0);
   will-change: clip-path, transform;
   z-index: 20;
@@ -163,15 +163,11 @@ a {
   display: block;
   overflow: hidden;
   -webkit-text-fill-color: transparent;
-  text-shadow:
-    0 1.5em 0 currentColor,
-    0 0 0 currentColor;
+  text-shadow: 0 1.5em 0 currentColor, 0 0 0 currentColor;
   transition: text-shadow 0.3s ease;
 }
 .mdl-hero .herocta:hover span {
-  text-shadow:
-    0 0 0 currentColor,
-    0 -1.5em 0 currentColor;
+  text-shadow: 0 0 0 currentColor, 0 -1.5em 0 currentColor;
 }
 .mdl-hero .herocta:hover {
   background-color: #0969b3;
@@ -382,15 +378,11 @@ a {
   display: block;
   overflow: hidden;
   -webkit-text-fill-color: transparent;
-  text-shadow:
-    0 1.5em 0 currentColor,
-    0 0 0 currentColor;
+  text-shadow: 0 1.5em 0 currentColor, 0 0 0 currentColor;
   transition: text-shadow 0.3s ease;
 }
 .mdl-seo .seocta:hover span {
-  text-shadow:
-    0 0 0 currentColor,
-    0 -1.5em 0 currentColor;
+  text-shadow: 0 0 0 currentColor, 0 -1.5em 0 currentColor;
 }
 .mdl-seo .seocta:hover {
   background-color: #0969b3;
